@@ -29,19 +29,6 @@ dev = [
     "ruff",  # linting
 ]
 
-[project.urls]
-Repository = "https://github.com/sjonny-ivy/mnodes"
-BugTracker = "https://github.com/sjonny-ivy/mnodes/issues"
-Documentation = "https://github.com/sjonny-ivy/mnodes/wiki"
-
-
-[tool.comfy]
-PublisherId = "sjonny-ivy"
-DisplayName = "MNodes"
-Icon = ""
-Tags = []
-Repository = "https://github.com/sjonny-ivy/mnodes"
-
 includes = []
 
 [tool.setuptools.package-data]
